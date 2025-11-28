@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  mysql-host: "mysql-service"
+  mysql-port: "3306"
+  mysql-database: "ecommerce"
+  mysql-user: "root"
+  jwt-expire: "7d"
+  # Add other non-sensitive configuration here
+

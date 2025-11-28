@@ -1,0 +1,15 @@
+# Kustomization file for easier management
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - secrets.yaml
+  - configmap.yaml
+  - mysql-deployment.yaml
+  - backend-deployment.yaml
+  - frontend-deployment.yaml
+
+commonLabels:
+  app: shopvibe
+  version: v1.0.0
+
